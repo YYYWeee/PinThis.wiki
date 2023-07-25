@@ -10,13 +10,12 @@
 * Users should be able to update their boards.
 * Users should be able to delete their boards.
 
-### Comments
+### Comments (partial CRUD)
 * Users should be able to view all comments on a pin.
 * Users should be able to create new comments on a pin.
-* Users should be able to update their comments on a pin.
 * Users should be able to delete their comment from a pin.
 
-### Favorites
+### Favorites (partial CRUD)
 * Users should be able to see all Pins they favorited.
 * Users should be able to favorite Pins.
 * Users should be able to unfavorite Pins.

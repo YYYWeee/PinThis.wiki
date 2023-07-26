@@ -9,7 +9,7 @@
 * If there's no comment had been created, there is a text below the heading "No comments yet! Add one to start the conversation."
 * If there are comments had been created, in the bottom show the comment count.
 * If the review count is 1, it should show "1 Comment" (not "1 Comments").
-* (pending)Added to favorites by 2 others
+
 
 
 

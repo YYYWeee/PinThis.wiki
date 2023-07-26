@@ -44,6 +44,7 @@
     * I would like to see 'share' and 'edit' buttons.
     * I would like to see all the boards where I'm an owner or a collaborator.
 
+
 ## Pins
 
 ### Viewing all pins
@@ -141,6 +142,8 @@
 - If I am the creator of the pin, deleting this pin will also delete it from the `Created` section.
 
 
+
+
 ## Boards
 
 ### Create Board 
@@ -163,6 +166,8 @@ As an authenticated user, I want to be able to edit my boards. When I navigate t
 As an authenticated user, I want to be able to delete my boards. When I navigate to `/username`:
 * 	 I should be able to click on a button that deletes my board 
 
+
+
 ## Comments
 
 ### View a comment
@@ -171,8 +176,6 @@ As an authenticated user, I want to be able to delete my boards. When I navigate
 * If there's no comment had been created, there is a text below the heading "No comments yet! Add one to start the conversation."
 * If there are comments had been created, in the bottom show the comment count.
 * If the review count is 1, it should show "1 Comment" (not "1 Comments").
-
-
 
 
 ### Create a comment

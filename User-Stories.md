@@ -1,5 +1,3 @@
-# User Stories
-
 ## Pins
 
 ### Viewing all pins

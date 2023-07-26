@@ -108,3 +108,4 @@ Questions:
 4. Do we want the create multiple pins function? `Duplicate` in `...` in create pins modal
 5. The created section in the user profile is weried. I created many pins but only showed one there.
 6. A pin could be saved to different boards and have different ids. seems like different entries in the pins table. ??
+7. when create a pin, no choice for allow comments and shopping recommendations. they are in edit pin table... and what is shopping recommendations? do we need that?

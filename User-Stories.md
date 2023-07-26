@@ -96,11 +96,11 @@
 
 - If I am the creator of the pin, deleting this pin will also delete it from the `Created` section.
 
-for Favourite
+## for Favourite
 only owner and collabortor could favorirate a pin.
 if there is no favourite, then hide favourite filter in the board.
 
-Questions:
+## Questions:
 
 1. Do we need a join `like` table between users and pins table? so as to open the `likes` list.
 2. In `Edit this pin`, what is section?

@@ -37,3 +37,11 @@
   * While on any page of the site:
     * I can log out of my account and be redirected to a page displaying 'Get your next Idea'text and some random images.
       * So that I can easily log out to keep my information secure.
+
+### User Profile
+
+* As a logged-in user, I want to access my personal page by clicking on my profile picture located at the top-right corner of the page.
+  * When I'm on my personal page:
+    * I would like to see my photo, first name, last name, and username.
+    * I would like to see 'share' and 'edit' buttons.
+    * I would like to see all the boards where I'm an owner or a collaborator.

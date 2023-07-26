@@ -94,16 +94,26 @@
 
 - If I am the creator of the pin, deleting this pin will also delete it from the `Created` section.
 
-## for Favourite
-only owner and collabortor could favorirate a pin.
-if there is no favourite, then hide favourite filter in the board.
 
-## Questions:
+## Boards
 
-1. Do we need a join `like` table between users and pins table? so as to open the `likes` list.
-2. In `Edit this pin`, what is section?
-3. Does the number of favourite in the `All Pins` mean the favourites from board members? but they are all pins...
-4. Do we want the create multiple pins function? `Duplicate` in `...` in create pins modal
-5. The created section in the user profile is weried. I created many pins but only showed one there.
-6. A pin could be saved to different boards and have different ids. seems like different entries in the pins table. ??
-7. when create a pin, no choice for allow comments and shopping recommendations. they are in edit pin table... and what is shopping recommendations? do we need that?
+### Create Board 
+As an authenticated user, I want to be able to create boards. When I go to `/new-board`:
+* I should be able to create a board and give it a name 
+* 	 I should be able to add pins to my board 
+### View Board
+As an authenticated user, I want to be able to view my boards. 
+* When I navigate to `/username`:
+	* I should be able to see all the boards I have created or am a collaborator on 
+* When I navigate to `/creator/board:id` 
+* I should be able to see all the details about the board 
+* I should be able to see all the pins that I have pinned to the board 
+* I should be able to edit or delete pins that I have pinned to the board 
+### Update Board 
+As an authenticated user, I want to be able to edit my boards. When I navigate to `/username`:
+* 	I should be able to edit the name, description, and collaborators on the board 
+
+### Delete Board
+As an authenticated user, I want to be able to delete my boards. When I navigate to `/username`:
+* 	 I should be able to click on a button that deletes my board 
+

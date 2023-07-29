@@ -1,7 +1,7 @@
 ## Backend API Endpoints
 ### Authentication
 
-1. GET `/api/auth`: authenticates a user and return session user
+1. GET `/api/auth/`: authenticates a user and return session user
 
 2. POST `/api/auth/login`: login
 

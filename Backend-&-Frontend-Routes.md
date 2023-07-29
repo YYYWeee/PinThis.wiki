@@ -11,10 +11,13 @@ POST `/api/auth/signup`: Signup
 
 GET `/api/auth/unauthorized`: return unauthorized error
 
-### User
+### Users
 
-GET `/api/users/`: get all users
+GET `/api/users/`: get all users info
 
-GET `/api/users/:userId`: get a single user
+GET `/api/users/:userId`: get a single user info
 
+### Pins
+
+GET `/api/pins/all`: 
 

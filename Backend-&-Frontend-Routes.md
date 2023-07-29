@@ -13,11 +13,11 @@
 
 ### Users
 
-1. GET `/api/users`: get all users info
+1. GET `/api/users`: get all users
 
 2. GET `/api/users/:userId`: get a single user info
 
 ### Pins
 
-1. GET `/api/pins/all`: get all pins info
+1. GET `/api/pins/all`: get all pins
 

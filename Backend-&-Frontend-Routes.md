@@ -19,5 +19,5 @@
 
 ### Pins
 
-1. GET `/api/pins/all`: 
+1. GET `/api/pins/all`: get all pins info
 

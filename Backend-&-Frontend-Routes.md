@@ -1,19 +1,15 @@
 ## Backend API Endpoints
 ### Authentication
 
-GET `/api/auth/`: Authenticates a user and return session user
-
-POST `/api/auth/login`: Login
-
-GET `/api/auth/logout`: Logout
-
-POST `/api/auth/signup`: Signup
-
-GET `/api/auth/unauthorized`: return unauthorized error
+1. GET `/api/auth`: Authenticates a user and return session user
+2. POST `/api/auth/login`: Login
+3. GET `/api/auth/logout`: Logout
+4. POST `/api/auth/signup`: Signup
+5. GET `/api/auth/unauthorized`: return unauthorized error
 
 ### Users
 
-GET `/api/users/`: get all users info
+GET `/api/users`: get all users info
 
 GET `/api/users/:userId`: get a single user info
 

@@ -19,5 +19,7 @@
 
 ### Pins
 
-1. GET `/api/pins/all`: get all pins
+1. GET `/api/pins`: get all pins
+
+2. GET `/api/pins/:pinId`: get one pin
 

@@ -34,3 +34,11 @@
 3. DELETE `/api/boards/:boardId`: delete a board by id 
 
 ## Frontend Routes
+
+1. `/`: Landing page
+
+2. `/pins`: view all pins
+
+3. `/pins/:pinId`: view one pin details
+
+4. `/pin/pin-builder`: Create a new pin

@@ -32,3 +32,5 @@
 2. GET `/api/boards/:boardId`: get one board
 
 3. DELETE `/api/boards/:boardId`: delete a board by id 
+
+## Frontend Routes

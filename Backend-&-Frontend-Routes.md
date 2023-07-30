@@ -24,3 +24,9 @@
 2. GET `/api/pins/:pinId`: get one pin
 
 3. POST `/api/pins`: create a new pin
+
+### Boards
+
+1. GET `/api/boards`: get all current user's boards
+2. GET `/api/boards/:boardId`: get one board 
+3. DELETE `/api/boards/:boardId`: delete a board by id 

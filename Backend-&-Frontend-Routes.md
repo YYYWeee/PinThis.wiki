@@ -42,3 +42,10 @@
 3. `/pins/:pinId`: view one pin details
 
 4. `/pin/pin-builder`: Create a new pin
+
+5. `/:username`: user profile, view all boards and pins of this user (owner or collaborator)
+
+6. `/:username/:boardName`: view a single board of the user
+
+7. 
+

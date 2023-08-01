@@ -54,7 +54,7 @@
 
 ## Frontend Routes
 
-1. `/`: Landing page
+1. `/`: landing page
 
 2. `/pins`: view all pins
 

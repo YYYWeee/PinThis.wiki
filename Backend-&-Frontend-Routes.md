@@ -33,6 +33,17 @@
 
 3. DELETE `/api/boards/:boardId`: delete a board by id 
 
+
+### Comments
+
+1. GET `/:pinId/comments`: get all comments of a single pin
+
+2. POST `/:pinId/comments`: add a comment to a single pin
+
+3. PUT `/:commentId`: update a comment to a single pin
+
+4. DELETE `/:commentId`: delete a comment to a single pin
+
 ## Frontend Routes
 
 1. `/`: Landing page

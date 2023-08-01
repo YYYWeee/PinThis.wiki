@@ -25,6 +25,8 @@
 
 3. POST `/api/pins`: create a new pin
 
+4. PUT `/api/pins/:pinId`: update a pin
+
 ### Boards
 
 1. GET `/api/boards`: get all current user's boards

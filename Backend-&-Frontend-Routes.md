@@ -35,7 +35,7 @@
 
 2. GET `/api/boards/:boardId`: get one board
 
-3. POST `/api/boards`: create a new board
+3. POST `/api/boards/new`: create a new board
 
 4. PUT `/api/boards/:boardId`: update a board by id
 

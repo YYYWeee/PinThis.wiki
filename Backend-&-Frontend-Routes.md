@@ -25,15 +25,21 @@
 
 3. POST `/api/pins`: create a new pin
 
-4. PUT `/api/pins/:pinId`: update a pin
+4. PUT `/api/pins/:pinId`: update a pin by id
 
 ### Boards
 
-1. GET `/api/boards`: get all current user's boards
+1. GET `/api/boards`: get all boards of the user 
+ - user might not be the current sessionuser
+ - need to pass in the user_id
 
 2. GET `/api/boards/:boardId`: get one board
 
-3. DELETE `/api/boards/:boardId`: delete a board by id 
+3. POST `/api/boards`: create a new board
+
+4. PUT `/api/boards/:boardId`: update a board by id
+
+3. DELETE `/api/boards/:boardId`: delete a board by id
 
 
 ### Comments
@@ -42,9 +48,9 @@
 
 2. POST `/:pinId/comments`: add a comment to a single pin
 
-3. PUT `/:commentId`: update a comment to a single pin
+3. PUT `/:commentId`: update a comment to a single pin by id
 
-4. DELETE `/:commentId`: delete a comment to a single pin
+4. DELETE `/:commentId`: delete a comment to a single pin by id
 
 ## Frontend Routes
 

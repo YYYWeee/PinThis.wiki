@@ -29,7 +29,7 @@
 
 ### Boards
 
-1. GET `/api/boards`: get all boards of the user 
+1. GET `/api/boards/:username`: get all boards of the user 
  - user might not be the current sessionuser
  - need to pass in the user_id
 
